@@ -1,0 +1,500 @@
+:root{
+   --main-bg:rgb(52, 52, 52);
+
+}
+body{
+      font-family: "Poppins", sans-serif;
+}
+h1,h2,h3,h4,h5,h6{
+    font-family: "Montserrat", sans-serif; 
+}
+/* header */
+header{
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(../images/bg.jpg);
+    background-position: inherit;
+    background-size: cover;
+    min-height:100vh;
+}
+
+header .headr-content ul li {
+    list-style: none;
+}
+header .headr-content ul li a i{
+    color: white;
+    font-size: 14px;
+    width: 35px;
+    height: 35px;
+    line-height: 35px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.3);
+    margin: 2px;
+    padding: 3px;
+}
+header .headr-content h4{
+    font-size:3rem;
+    margin-bottom:10px ;
+}
+header .headr-content h1{
+    font-size:4rem;
+    padding-bottom: 12px;
+    padding-top: 12px;
+    margin: 0;
+
+}
+
+header .headr-content h1 #low{
+    font-weight: 100;
+}
+header .headr-content ul{
+    margin-top: 30px;
+}
+/* --------- */
+   /* navbar */
+ .navbar{
+    position: fixed !important;
+    background-color: white;
+    z-index: 1000001;
+    
+ }
+ .navbar .nav-link.active{
+    font-weight: bold;
+    color: rgb(160, 30, 30);
+ }
+.navbar .nav-item .nav-link:hover{
+    color: rgb(160, 30, 30);
+    font-weight: bold;
+}
+
+
+
+
+
+.navbar .container a {
+     color: rgb(0, 0, 0);
+    
+}
+/* ****************** */
+ /* hero */
+.hero .hero-caption .items .item1{
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    
+}
+.hero .hero-caption .items .item2{
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    
+}
+.hero .hero-caption .items .item3{
+    background-color: #f0f0f0;
+    border-radius: 5px;
+    
+}
+     /* hero-animation */
+.hero .hero-caption .items .item1 .ani{
+    height: 30px;
+    width: 95%;
+    padding: 5px;
+    background-color:#343434;
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    animation-name: square1;
+    animation-duration: 3s;
+}
+.hero .hero-caption .items .item2 .ani{
+    height: 30px;
+    width: 80%;
+    padding: 5px;
+    background-color:#343434;
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    animation-name: square2;
+    animation-duration: 2s;
+}
+.hero .hero-caption .items .item3 .ani{
+    height: 30px;
+    width: 90%;
+    padding: 5px;
+    background-color:#343434;
+    color: white;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    animation-name: square3;
+    animation-duration: 3s;
+}
+@keyframes  square1 {
+    from{
+        width: 20%;
+
+    }
+    to{
+       width: 95%;
+    }
+}
+@keyframes  square2 {
+    from{
+        width: 20%;
+
+    }
+    to{
+       width: 80%;
+    }
+}
+@keyframes  square3 {
+    from{
+        width: 20%;
+
+    }
+    to{
+       width: 90%;
+    }
+}
+/* hero-btn */
+.hero .btn1{
+    background-color: #343434;
+    color: #E7EBEE;
+}
+.hero .btn1:hover{
+    background-color: white;
+    color: #343434;
+    border: 1px solid black;
+}
+.hero .btn2{
+    background-color: white;
+    color: #343434;
+    border: 1px solid black;
+}
+.hero .btn2:hover{
+    background-color: #343434;
+    color: #E7EBEE;
+}
+
+/* ***************** */
+/* Services */
+.Services{
+    background-color : #F7F7F7 ;
+    text-align: center;
+}
+.Services .Services-header {
+    padding-top: 100px;
+    padding-bottom: 50px;
+}
+.Services .Services-header h2{
+    z-index:1122 ;
+}
+.Services .Services-header h2{
+    color: #343434;
+}
+.Services .items .inner{
+    padding-left: 50px;
+    height: 300px;
+    
+}
+.Services .items .inner .item {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    border-radius: 7px;
+    padding: 20px;
+    
+    
+}
+.Services .items .inner .item i{
+   background-color: #F7F7F7;
+   border-radius: 50%;
+   width: 75px;
+   height: 75px;
+   transition: all 1s;
+   
+}
+.Services .items .inner:hover .item i{
+        color: #E7EBEE;
+        background-color: #343434;
+}
+/* ************** */
+/* portfolio */
+ .Portfolio .container .port-head h3{
+    color: #343434;
+ }
+.Portfolio .inner .layer{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0.9);
+    opacity: 0;
+    transition: all 1s;
+}
+.Portfolio .inner .layer:hover{
+    opacity: 1;
+}
+.Portfolio .inner .layer .layer-caption  i{
+    margin: 2px;
+    padding-top:5px ;
+    width: 25px;
+    height: 25px;
+    color: white;
+    background-color: black;
+    border-radius: 50%;
+}
+.Portfolio .inner .layer .layer-caption  i:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black;
+}
+.Portfolio .nav-item .nav-link{
+    color: black;
+}
+.Portfolio .nav-item .nav-link.active{
+    background-color: rgb(185, 13, 13);
+    color: white;
+}
+
+/* ************ */
+/* Testimonials */
+.Testimonials{
+    background-color: #F7F7F7;
+    
+}
+ .Testimonials .Testimonials-head{
+    position: relative;
+    background-color: #F7F7F7;
+ }
+ .Testimonials .Testimonials-head h3{
+    color: #343434;
+ }
+  .Testimonials .Testimonials-head h3::after{
+    content: "";
+    width: 280px;
+    height: 20px;
+    left: 420px;
+    bottom: 45px;
+    position: absolute;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index: 1;
+  }
+  .client .image-client{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+  }
+  .carousel-indicators [data-bs-target]{
+    background-color: #a7a7a7;
+    color: #4e4e4e;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 5px;
+  }
+/* *********** */
+/* items */
+
+.items .container{
+       padding-bottom: 70px;
+       padding-top: 70px;
+}
+
+/* ************ */
+/* our teams */
+.teams{
+    background-color: #F7F7F7;
+}
+ .teams .team-head{
+    position: relative;
+ }
+ .teams .team-head h3{
+    color: #343434;
+    
+    
+ }
+  .teams .team-head h3::after{
+    content: "";
+    width: 240px;
+    height: 20px;
+    left: 441px;
+    bottom: 40px;
+    position: absolute;
+    background-image: url(../images/dots.png);
+    background-repeat: repeat;
+    z-index:111111111111111;
+  }
+  .teams .my-team .team1 .team-caption{
+    background-color: #5B5B5B;
+    color: white;
+    border-bottom-left-radius:5px ;
+    border-bottom-right-radius:5px ;
+  }
+  .teams .my-team .team1 .layer{
+    background-color: rgba(255, 255, 255, 0.9);
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: all 1.5s;
+  }
+  .teams .my-team .team1 .layer:hover{
+    opacity: 1;
+  }
+.teams .my-team .team1 .layer .icons a{
+        background-color: black;
+        color: white;
+        border-radius: 50%;
+    }
+.teams .my-team .team1 .layer .icons a:hover{
+        background-color: white;
+        color: black;
+        border: 1px solid black;
+    }
+/* *********** */
+/* contact us */
+.teams .team-head{
+    position: relative;
+ }
+ .teams .team-head h3{
+    color: #343434;
+     
+ }
+ .contact .container .icon i{
+    background-color: rgb(231, 231, 231);
+    border-radius: 50%;
+    transition: all .5s;
+ }
+ .contact .container .icon:hover i {
+ background-color: black;
+ color: white;
+ }
+ .contact .container .form-bg input{
+    background-color: #F4F4F4;
+ }
+ .contact .container .form-bg textarea{
+    background-color: #F4F4F4;
+    height: 200px;
+ }
+ .contact .container .submit button{
+    background-color: #1C1C1C;
+    color: white;
+ }
+ .contact .container .submit button:hover{
+    background-color: white;
+    color: #1C1C1C;
+    border: 1px solid black;
+ }
+/* ************ */
+/* footer */
+footer{
+    background-color: #1C1C1C;
+}
+.footer .container p{
+    color: #7b8891;
+}
+/* ******** */
+/* ****** Media Querys */
+
+@media (max-width: 767px) {
+    header {
+        min-height: auto;
+        padding: 40px 0;
+        text-align: center;
+    }
+    header .headr-content h1 {
+        font-size: 2rem;
+    }
+    header .headr-content h4 {
+        font-size: 1.5rem;
+    }
+    header .headr-content ul {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 0;
+    }
+    .navbar .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar-nav {
+        text-align: center;
+    }
+
+    /* hero */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    .hero .hero-caption,
+    .hero .hero-img {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    /* Services */
+    .Services .items {
+        flex-direction: column;
+        align-items: center;
+    }
+    .Services .inner {
+        width: 100% !important;
+        margin-bottom: 20px;
+        padding-left: 0 !important;
+    }
+
+    /* Portfolio */
+    .Portfolio .col-md-4 {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    /* Testimonials */
+    .Testimonials .client {
+        padding: 0 10px;
+        text-align: center;
+    }
+    .Testimonials .Testimonials-head h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 180px;
+    }
+
+    /* Items stats */
+    .items .container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .items .col-md-3 {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+
+    /* Teams */
+    .teams .my-team {
+        flex-direction: column;
+        align-items: center;
+    }
+    .teams .col-md-4 {
+        width: 100% !important;
+        margin-bottom: 20px;
+    }
+    .teams .team-head h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 180px;
+    }
+
+    /* Contact */
+    .contact .icon {
+        width: 100% !important;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+    .contact form {
+        width: 100% !important;
+    }
+
+    /* Footer */
+    footer {
+        text-align: center;
+    }
+}
